@@ -81,10 +81,19 @@
     @apply bg-black;
     color: hsl(var(--foreground));
     font-feature-settings: "rlig" 1, "calt" 1;
+    cursor: grab;
   }
 
   html {
     @apply scroll-smooth;
+  }
+
+  button, a, [role="button"] {
+    cursor: grab;
+  }
+
+  button:active, a:active, [role="button"]:active {
+    cursor: grabbing;
   }
 
   .text-shadow {
@@ -95,6 +104,14 @@
 @layer utilities {
   .img-shadow {
     filter: drop-shadow(-6px 8px 15px rgba(0,0,0,0.4));
+  }
+  
+  .product-hover-container {
+    cursor: grab;
+  }
+  
+  .product-hover-container:active {
+    cursor: grabbing;
   }
 }
 
